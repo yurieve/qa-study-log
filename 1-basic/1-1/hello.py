@@ -6,8 +6,12 @@ print(3 + 5)
 a = "Pyt"
 print(a)
 
-#에러
-print('Hi)
+# 따옴표 하나 빼먹은 경우 에러
+# 에러 원인 적기
+# File "c:\qa-study-log\1-basic\1-1\hello.py", line 10
+#  print('Hi)
+# SyntaxError: unterminated string literal (detected at line 10)
+print('Hi')
 
 # 이름, 직무, 경력 3줄로 출력
 name = "yuri"
